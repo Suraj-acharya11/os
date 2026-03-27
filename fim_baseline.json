@@ -1,0 +1,110 @@
+{
+  "D:\\os\\demo_files\\README.md": {
+    "hash": "1ce259119a6979613f58890960649ad5c62918175fd528289ea561b4e6c150bf",
+    "sensitivity": "MEDIUM",
+    "size": 18,
+    "mtime": 1774599772.7056015,
+    "permissions": "666",
+    "owner_uid": 0,
+    "recorded_at": "2026-03-27T13:52:52.789601"
+  },
+  "D:\\os\\demo_files\\app.py": {
+    "hash": "fbfbb18e31ae511d8dedeb7dbc2128e9fa54e1a57778441d8df3ae206b0a7166",
+    "sensitivity": "MEDIUM",
+    "size": 36,
+    "mtime": 1774599772.703613,
+    "permissions": "666",
+    "owner_uid": 0,
+    "recorded_at": "2026-03-27T13:52:52.835158"
+  },
+  "D:\\os\\demo_files\\build_output.pyc": {
+    "hash": "96e6163fa941a3b69ad294e9423de300d5c9fb518e2e640e481ed555d02c6439",
+    "sensitivity": "LOW",
+    "size": 31,
+    "mtime": 1774599772.709615,
+    "permissions": "666",
+    "owner_uid": 0,
+    "recorded_at": "2026-03-27T13:52:52.838456"
+  },
+  "D:\\os\\demo_files\\config.env": {
+    "hash": "113b12f2e218dee9876e8d1f2e9eecd41f8af5ddd06df266129fcc9387af5156",
+    "sensitivity": "HIGH",
+    "size": 80,
+    "mtime": 1774599827.0116794,
+    "permissions": "666",
+    "owner_uid": 0,
+    "recorded_at": "2026-03-27T13:53:47.049851"
+  },
+  "D:\\os\\demo_files\\data.csv": {
+    "hash": "894b0a9fa2570aa144f772bf3323ef0ad4a664b8392d2181017f0ef87605b7e2",
+    "sensitivity": "MEDIUM",
+    "size": 40,
+    "mtime": 1774599772.7119827,
+    "permissions": "666",
+    "owner_uid": 0,
+    "recorded_at": "2026-03-27T13:52:52.935360"
+  },
+  "D:\\os\\demo_files\\database.db": {
+    "hash": "2d2eef3e092af52b5837160fe2e3954907a4bfed1469edd2e6422749a6b16b7a",
+    "sensitivity": "HIGH",
+    "size": 6,
+    "mtime": 1774599772.6971917,
+    "permissions": "666",
+    "owner_uid": 0,
+    "recorded_at": "2026-03-27T13:52:52.954733"
+  },
+  "D:\\os\\demo_files\\etc\\hosts": {
+    "hash": "e0802313e50e2b94580ac045356ea9cbd88106bede5525634964412a7811f52a",
+    "sensitivity": "HIGH",
+    "size": 21,
+    "mtime": 1774599772.7129805,
+    "permissions": "666",
+    "owner_uid": 0,
+    "recorded_at": "2026-03-27T13:52:52.977166"
+  },
+  "D:\\os\\demo_files\\etc\\nginx.conf": {
+    "hash": "c0315e7b3d60390f1ea52f761108eaddcd1845980b1fd50ee7479d478fe8597d",
+    "sensitivity": "HIGH",
+    "size": 23,
+    "mtime": 1774599772.7148182,
+    "permissions": "666",
+    "owner_uid": 0,
+    "recorded_at": "2026-03-27T13:52:53.007616"
+  },
+  "D:\\os\\demo_files\\index.html": {
+    "hash": "990b77169f8ae0c5db1a2bb7d1c0da876a01be90a418820d01f9bf1692439c2b",
+    "sensitivity": "MEDIUM",
+    "size": 33,
+    "mtime": 1774599772.7046084,
+    "permissions": "666",
+    "owner_uid": 0,
+    "recorded_at": "2026-03-27T13:52:53.062161"
+  },
+  "D:\\os\\demo_files\\notes.txt": {
+    "hash": "de4f40efc404d55eb769924c9aedd918234ec4d3a842210c08ff0118542c9c93",
+    "sensitivity": "MEDIUM",
+    "size": 35,
+    "mtime": 1774599772.7069895,
+    "permissions": "666",
+    "owner_uid": 0,
+    "recorded_at": "2026-03-27T13:52:53.095546"
+  },
+  "D:\\os\\demo_files\\report.pdf": {
+    "hash": "f9670393790b8b9a6487fd88ce8b7ba20c4e8360e40ec2e2af0e75c23d623454",
+    "sensitivity": "MEDIUM",
+    "size": 25,
+    "mtime": 1774599772.7109845,
+    "permissions": "666",
+    "owner_uid": 0,
+    "recorded_at": "2026-03-27T13:52:53.124090"
+  },
+  "D:\\os\\demo_files\\temp_cache.tmp": {
+    "hash": "161ed3f2cbf12ca13979fcc49723bca09eb90b6176bfa30ef91130d7974fc3ad",
+    "sensitivity": "LOW",
+    "size": 16,
+    "mtime": 1774599772.7083519,
+    "permissions": "666",
+    "owner_uid": 0,
+    "recorded_at": "2026-03-27T13:52:53.156226"
+  }
+}

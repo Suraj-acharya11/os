@@ -1,0 +1,5 @@
+[2026-03-27T13:53:47] [CRITICAL] CRITICAL: HIGH-sensitivity file modified! config.env
+           File: D:\os\demo_files\config.env
+           Old Hash: 7b0a2ad7f0c7d0976e1ae1e35e9b9c09fea3f629e5ebeaba0206a21d7d8b5976
+           New Hash: 113b12f2e218dee9876e8d1f2e9eecd41f8af5ddd06df266129fcc9387af5156
+
